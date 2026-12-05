@@ -46,6 +46,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 4. Always start each set of readings from the null position.
 
 ## CIRCUIT DIAGRAM
+<img width="1600" height="1352" alt="WhatsApp Image 2026-12-05 at 22 48 31" src="https://github.com/user-attachments/assets/e4b31b21-0724-41de-97ed-237263375390" />
 
 
 
@@ -74,10 +75,12 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## OBSERVATION TABLE
 
 ### A. Positive displacement of core
+<img width="1600" height="786" alt="WhatsApp Image 2026-12-05 at 22 54 25" src="https://github.com/user-attachments/assets/215fdf51-8e87-48b9-a918-1328cd8fff8d" />
 
 
 
 ### B. Negative displacement of core
+<img width="1600" height="786" alt="WhatsApp Image 2026-12-05 at 22 54 25" src="https://github.com/user-attachments/assets/32d2958c-fcf4-4608-bb01-493fb3993576" />
 
 
 
@@ -90,6 +93,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
+<img width="1428" height="1600" alt="WhatsApp Image 2026-12-05 at 22 53 46" src="https://github.com/user-attachments/assets/004b7bd4-1803-48c5-9360-4f5ca8d46ac5" />
 
 
 
